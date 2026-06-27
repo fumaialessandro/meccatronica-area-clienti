@@ -1,0 +1,33 @@
+# Copia questo file in ".env" e compila i valori.
+
+# Porta del server
+PORT=3000
+
+# Indirizzo pubblico del sito (usato nei link di disiscrizione)
+BASE_URL=https://area.meccatronicafumai.it
+
+# Password del pannello officina
+ADMIN_PASSWORD=scegli-una-password
+
+# Chiave segreta per i cookie (metti una stringa lunga e casuale)
+SESSION_SECRET=metti-qui-una-stringa-lunga-casuale
+
+# Telefono mostrato nei messaggi
+OFFICINA_TEL=366 159 0519
+
+# --- INVIO EMAIL (SMTP) ---
+# Lascia SMTP_HOST vuoto per la "modalità prova" (stampa a schermo, non invia).
+# Esempio con un provider qualsiasi (Aruba, Register, Brevo, Gmail, ecc.)
+SMTP_HOST=
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=
+SMTP_PASS=
+MAIL_FROM=Meccatronica Fumai <info@meccatronicafumai.it>
+
+# Orario del controllo giornaliero (formato cron). Default 08:00.
+CRON_ORARIO=0 8 * * *
+TZ=Europe/Rome
+
+# Chiave per il cron esterno (facoltativo, se l'hosting va in pausa)
+CRON_KEY=
