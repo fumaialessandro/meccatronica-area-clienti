@@ -8,7 +8,7 @@
     "import": "node scripts/import-csv.js",
     "promemoria": "node -e \"require('dotenv').config();require('./src/mailer').eseguiPromemoria().then(r=>console.log(r))\""
   },
-  "engines": { "node": ">=18" },
+  "engines": { "node": "22.x" },
   "dependencies": {
     "better-sqlite3": "^11.3.0",
     "dotenv": "^16.4.5",
